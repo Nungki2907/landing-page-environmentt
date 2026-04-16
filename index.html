@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Environs - Environmental & Nature</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOPBAR -->
+    <!-- Topbar -->
+    <header id="mainHeader">
+        <div class="topbar d-flex justify-content-between align-items-center">
+            <div class="container-fluid d-flex justify-content-between align-items-center">
+                <div>
+                    <i class="bi bi-envelope"></i> example@gmail.com
+                    <i class="bi bi-telephone ms-3"></i> +0123456789
+                </div>
+
+                <div>
+                    <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-pinterest"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-3 text-success" href="#">Environs</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="service.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="causes.html">Causes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="events.html">Events</a>
+                        </li>
+
+                        <!-- DROPDOWN -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                                Pages
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#gallery">Gallery</a></li>
+                                <li><a class="dropdown-item" href="#team">Team</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#kontak">Contact</a>
+                        </li>
+                    </ul>
+                    <!-- BUTTON -->
+                    <a href="#donate" class="btn btn-success px-4 donate-btn">Donate Now</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO CAROUSEL -->
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+                aria-current="true"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="5000">
+                <div class="hero-slide"
+                    style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=2000');">
+                    <div class="container h-100 d-flex align-items-center justify-content-center">
+                        <div class="text-center text-white hero-content-offset">
+                            <h5 class="subtitle">WARISAN MASA DEPAN</h5>
+                            <h1 class="display-3 fw-bold mb-3">Edukasi Untuk <br> Perubahan</h1>
+                            <p class="lead mx-auto mb-4" style="max-width: 750px;">Membangun kesadaran lingkungan sejak
+                                dini melalui workshop dan kelas alam. Jadilah mentor bagi para calon penjaga bumi.</p>
+                            <a href="#" class="btn btn-hero">Daftar Relawan Pengajar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="5000">
+                <div class="hero-slide"
+                    style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=2000');">
+                    <div class="container h-100 d-flex align-items-center justify-content-center">
+                        <div class="text-center text-white hero-content-offset">
+                            <h5 class="subtitle">AKSI NYATA</h5>
+                            <h1 class="display-3 fw-bold mb-3">Pulihkan Hijau <br> Bumi Kita</h1>
+                            <p class="lead mx-auto mb-4" style="max-width: 750px;">Satu pohon yang Anda tanam hari ini
+                                adalah nafas bagi generasi mendatang. Mari bergabung dalam gerakan reboisasi nasional.
+                            </p>
+                            <a href="#" class="btn btn-hero">Mulai Menanam</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="5000">
+                <div class="hero-slide"
+                    style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=2000');">
+                    <div class="container h-100 d-flex align-items-center justify-content-center">
+                        <div class="text-center text-white hero-content-offset">
+                            <h5 class="subtitle">KONSERVASI ALAM</h5>
+                            <h1 class="display-3 fw-bold mb-3">Lindungi Sumber <br> Kehidupan</h1>
+                            <p class="lead mx-auto mb-4" style="max-width: 750px;">Bersama menjaga ekosistem hutan dan
+                                air untuk masa depan yang lebih berkelanjutan. Setiap tetes sangat berarti.</p>
+                            <a href="#" class="btn btn-hero">Pelajari Program</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <section class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="about-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=800"
+                            alt="About Us" class="img-fluid rounded shadow">
+                        <div class="decorative-border"></div>
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <h6 class="text-success fw-bold">ABOUT US</h6>
+                    <h2 class="display-6 fw-bold mb-4">Tujuan Kami Adalah Menjaga Kelestarian Alam</h2>
+                    <p class="text-muted mb-4">Kami adalah organisasi yang berdedikasi untuk memulihkan ekosistem dan
+                        mengedukasi masyarakat tentang pentingnya keberlanjutan. Bersama, kita bisa menciptakan dunia
+                        yang lebih hijau untuk generasi mendatang.</p>
+
+                    <div class="about-tabs-container p-4">
+                        <ul class="nav nav-pills mb-3 gap-2" id="pills-tab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="pills-about-tab" data-bs-toggle="pill"
+                                    data-bs-target="#pills-about" type="button" role="tab">About</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pills-mission-tab" data-bs-toggle="pill"
+                                    data-bs-target="#pills-mission" type="button" role="tab">Mission</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pills-vision-tab" data-bs-toggle="pill"
+                                    data-bs-target="#pills-vision" type="button" role="tab">Vision</button>
+                            </li>
+                        </ul>
+
+                        <div class="tab-content mt-3" id="pills-tabContent">
+                            <div class="tab-pane fade show active" id="pills-about" role="tabpanel">
+                                <h6 class="fw-bold text-uppercase">Tentang Kami</h6>
+                                <p class="small text-muted">Mengurangi dampak pemanasan global melalui aksi penanaman
+                                    hutan kembali dan kampanye pengurangan limbah plastik secara berkelanjutan.</p>
+                            </div>
+                            <div class="tab-pane fade" id="pills-mission" role="tabpanel">
+                                <h6 class="fw-bold text-uppercase">Misi Kami</h6>
+                                <p class="small text-muted">Memberdayakan komunitas lokal untuk menjaga keanekaragaman
+                                    hayati dan menyediakan solusi edukasi lingkungan yang inovatif.</p>
+                            </div>
+                            <div class="tab-pane fade" id="pills-vision" role="tabpanel">
+                                <h6 class="fw-bold text-uppercase">Visi Kami</h6>
+                                <p class="small text-muted">Menjadi penggerak utama dalam pemulihan ekosistem hijau
+                                    dunia demi kelangsungan hidup generasi yang akan datang.</p>
+                            </div>
+                        </div>
+
+                        <a href="#" class="btn btn-success btn-readmore mt-3">Read More</a>
+                    </div>
+                </div>
+    </section>
+
+    <section class="feature-section py-5 bg-light">
+        <div class="container text-center">
+            <h6 class="text-success fw-bold">WHAT WE DO</h6>
+            <h2 class="fw-bold mb-5">Kontribusi Nyata Kami Untuk Menjaga<br>Kelestarian Lingkungan</h2>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card h-100">
+                        <div class="card-img-container">
+                            <img src="ASSET/pengumpulan dana.jpg" alt="Pengumpulan dana">
+                            <div class="card-overlay">
+                                <h5>Penggalangan Dana</h5>
+                            </div>
+                        </div>
+                        <div class="p-3">
+                            <p class="small text-muted">Mengumpulkan dukungan finansial secara transparan untuk
+                                membiayai proyek penghijauan.</p>
+                            <a href="#" class="btn btn-sm">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card h-100">
+                        <div class="card-img-container">
+                            <img src="ASSET/kemitraan.jpg" alt="Kemitraan Strategis">
+                            <div class="card-overlay">
+                                <h5>Kemitraan Strategis</h5>
+                            </div>
+                        </div>
+                        <div class="p-3">
+                            <p class="small text-muted">Bekerja sama erat dengan pemerintah dan sektor swasta untuk
+                                menciptakan solusi berkelanjutan.</p>
+                            <a href="#" class="btn btn-sm">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card h-100">
+                        <div class="card-img-container">
+                            <img src="ASSET/wisata.jpg" alt="Ekowisata Terpadu">
+                            <div class="card-overlay">
+                                <h5>Ekowisata Terpadu</h5>
+                            </div>
+                        </div>
+                        <div class="p-3">
+                            <p class="small text-muted">Menyediakan tur edukasi alam yang dipandu oleh ahli profesional
+                                untuk meningkatkan kesadaran.</p>
+                            <a href="#" class="btn btn-sm">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card h-100">
+                        <div class="card-img-container">
+                            <img src="ASSET/satwa.jpg" alt="Konservasi satwa">
+                            <div class="card-overlay">
+                                <h5>Konservasi Satwa</h5>
+                            </div>
+                        </div>
+                        <div class="p-3">
+                            <p class="small text-muted">Melindungi habitat asli hewan liar dari perburuan dan kerusakan
+                                lahan guna menjaga rantai makanan.</p>
+                            <a href="#" class="btn btn-sm">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="services-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h6 class="text-success fw-bold">DONATION</h6>
+                <h2 class="fw-bold">Uang Anda akan menyelamatkan hidup kami.</h2>
+            </div>
+
+            <section class="causes-section">
+                <div class="container">
+                    <div class="row g-4 justify-content-center">
+
+                        <div class="col-md-4">
+                            <div class="card-cause" style="background-image: url('ASSET/Alam.jpg');">
+                                <div class="card-overlay">
+                                    <span class="badge-category">ORGANIK</span>
+                                    <h3>Bantu Kami Lebih Banyak</h3>
+                                    <p>Melindungi lingkungan adalah tanggung jawab kita bersama untuk menjaga
+                                        kelestarian alam demi kehidupan yang sehat dan berkelanjutan.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-cause" style="background-image: url('ASSET/laut.jpg');">
+                                <div class="card-overlay">
+                                    <span class="badge-category">EKOSISTEM</span>
+                                    <h3>Bantu Kami Lebih Banyak</h3>
+                                    <p>Melindungi lingkungan adalah tanggung jawab kita bersama untuk menjaga
+                                        kelestarian alam demi kehidupan yang sehat dan berkelanjutan.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-cause" style="background-image: url('ASSET/recycle.jpg');">
+                                <div class="card-overlay">
+                                    <span class="badge-category">RECYCLING</span>
+                                    <h3>Bantu Kami Lebih Banyak</h3>
+                                    <p>Melindungi lingkungan adalah tanggung jawab kita bersama untuk menjaga
+                                        kelestarian alam demi kehidupan yang sehat dan berkelanjutan.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+            <!-- BUTTON -->
+            <div class="mt-5 text-center">
+                <a class="btn btn-success px-4 border-0 btn-custom">All Donation</a>
+            </div>
+        </div>
+    </section>
+    <section class="achievement-section">
+
+        <div class="achievement-content">
+            <h2>ACHIEVEMENTS</h2>
+            <p>
+                Langkah kecil yang kita lakukan hari ini dapat membawa perubahan besar untuk masa depan bumi.
+                Bersama, kita bisa menjaga lingkungan agar tetap lestari dan bermanfaat bagi generasi mendatang.
+            </p>
+
+            <div class="boxes">
+
+                <div class="box">
+                    <i class="fa fa-thumbs-up"></i>
+                    <h4>Beavers Saved</h4>
+                    <span class="counter" data-target="3000">0</span>
+                </div>
+
+                <div class="box">
+                    <i class="fa fa-money"></i>
+                    <h4>Funds</h4>
+                    <span class="counter" data-target="513">0</span>
+                </div>
+
+                <div class="box">
+                    <i class="fa fa-user"></i>
+                    <h4>Volunteer</h4>
+                    <span class="counter" data-target="713">0</span>
+                </div>
+
+                <div class="box">
+                    <i class="fa fa-heart"></i>
+                    <h4>Days of Help</h4>
+                    <span class="counter" data-target="487">0</span>
+                </div>
+
+            </div>
+
+            <a href="#" class="btn-achievement">Join With Us</a>
+        </div>
+
+    </section>
+
+    <!-- ===== RECENT CAUSES ===== -->
+    <section class="section-header">
+        <h5 class="subtitle">Recent Causes</h5>
+        <h2 class="title">Lingkungan Membutuhkan Perlindungan Kita</h2>
+        <p class="desc">
+            Lingkungan membutuhkan perhatian dan perlindungan dari kita semua. Dengan menjaga kebersihan,
+            mengurangi sampah, serta memanfaatkan sumber daya alam secara bijak, kita dapat membantu melestarikan alam.
+        </p>
+    </section>
+
+    <!-- ===== CARD ===== -->
+    <main class="card-container">
+
+        <!-- CARD 1 -->
+        <div class="card">
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1528323273322-d81458248d40?w=800">
+                <button class="btn-donate-card">Donate Now</button>
+
+                <div class="progress-section">
+                    <div class="stats-bar">
+                        <span>Goal: $2000</span>
+                        <span>Raised: $1200</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" style="width: 60%;">
+                            <div class="percent-box">60%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-content">
+                <h3>Aksi Bersih Lingkungan</h3>
+                <p class="desc-text">
+                    Program ini berfokus pada kegiatan pembersihan lingkungan dari sampah, khususnya plastik yang
+                    mencemari alam.
+                    Melalui aksi gotong royong bersama masyarakat, kegiatan ini tidak hanya membersihkan lingkungan
+                    tetapi juga
+                    menumbuhkan kepedulian terhadap kebersihan sekitar. Dengan adanya program ini, diharapkan kesadaran
+                    masyarakat
+                    dalam menjaga kelestarian lingkungan dapat terus meningkat secara berkelanjutan. Mari kita jaga
+                    lingkungan kita dengan cara membersihkannya
+                </p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800">
+                <button class="btn-donate-card">Donate Now</button>
+
+                <div class="progress-section">
+                    <div class="stats-bar">
+                        <span>Goal: $3000</span>
+                        <span>Raised: $1400</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" style="width: 45%;">
+                            <div class="percent-box">45%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-content">
+                <h3>Bangun Sekolah Untuk Anak-anak Miskin</h3>
+                <p class="desc-text">
+                    Program ini membantu menyediakan fasilitas pendidikan yang layak bagi anak-anak dari keluarga kurang
+                    mampu.
+                    Melalui pembangunan dan perbaikan sarana belajar, program ini bertujuan menciptakan lingkungan
+                    pendidikan
+                    yang nyaman dan aman. Dengan dukungan dari berbagai pihak, diharapkan anak-anak dapat memperoleh
+                    akses pendidikan
+                    yang lebih baik serta memiliki kesempatan meraih masa depan yang lebih cerah. Cerdaskan siswa bangsa
+                    ini
+                </p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+            <div class="img-box">
+                <img src="ASSET/laut.jpg">
+                <button class="btn-donate-card">Donate Now</button>
+
+                <div class="progress-section">
+                    <div class="stats-bar">
+                        <span>Goal: $4000</span>
+                        <span>Raised: $2000</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" style="width: 50%;">
+                            <div class="percent-box">50%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-content">
+                <h3>Akses Air Bersih Untuk Warga</h3>
+                <p class="desc-text">
+                    Program ini bertujuan menyediakan sumber air bersih bagi masyarakat yang kesulitan mendapatkan air
+                    layak konsumsi.
+                    Melalui pembangunan fasilitas air seperti sumur dan instalasi penampungan, program ini membantu
+                    memenuhi kebutuhan
+                    dasar warga sehari-hari. Dengan adanya akses air bersih yang memadai, kualitas kesehatan dan
+                    kesejahteraan masyarakat
+                    dapat meningkat secara berkelanjutan. Gunakan air yang bersih untuk berkegiatan
+                </p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="card">
+            <div class="img-box">
+                <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=800">
+                <button class="btn-donate-card">Donate Now</button>
+
+                <div class="progress-section">
+                    <div class="stats-bar">
+                        <span>Goal: $2500</span>
+                        <span>Raised: $1800</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" style="width: 70%;">
+                            <div class="percent-box">70%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-content">
+                <h3>Program Penanaman Pohon</h3>
+                <p class="desc-text">
+                    Program ini berfokus pada kegiatan penanaman pohon di wilayah yang mengalami kerusakan lingkungan
+                    akibat deforestasi.
+                    Melalui keterlibatan masyarakat, program ini bertujuan memulihkan kondisi alam sekaligus
+                    meningkatkan kesadaran akan
+                    pentingnya menjaga lingkungan. Dengan adanya kegiatan ini, diharapkan kualitas udara semakin baik
+                    dan keseimbangan
+                    ekosistem tetap terjaga. Ayo kita menanam banyak pohon.
+                </p>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </div>
+
+    </main>
+
+    <section class="events">
+
+        <p class="subtitle">UPCOMING EVENTS</p>
+
+        <h2 class="title">
+            Bantulah Kami Hari Ini, Karena Besok Mungkin Anda yang Membutuhkan Lebih Banyak Bantuan!
+        </h2>
+
+        <!-- PANAH -->
+        <div class="top-controls">
+            <button onclick="prevSlide()"><i class="fa fa-arrow-left"></i></button>
+            <button onclick="nextSlide()"><i class="fa fa-arrow-right"></i></button>
+        </div>
+
+        <div class="wrapper">
+            <div class="viewport">
+                <div class="track" id="track">
+
+                    <!-- CARD 1 -->
+                    <div class="card">
+                        <img
+                            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&auto=format&fit=crop">
+                        <div class="content">
+                            <div class="meta">
+                                <span>Indonesia</span>
+                                <span>10 Feb, 2023</span>
+                            </div>
+                            <h3>Aksi Bersih Kota</h3>
+                            <p>Kegiatan gotong royong membersihkan lingkungan perkotaan dari sampah.</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="card">
+                        <img
+                            src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&auto=format&fit=crop">
+                        <div class="content">
+                            <div class="meta">
+                                <span>China</span>
+                                <span>12 Feb, 2023</span>
+                            </div>
+                            <h3>Pelestarian Hutan</h3>
+                            <p>Program menjaga kelestarian hutan dan mencegah penebangan liar. Mari lestarikan hutan
+                                kita bersama.</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff">
+                        <div class="content">
+                            <div class="meta">
+                                <span>Rusia</span>
+                                <span>14 Feb, 2023</span>
+                            </div>
+                            <h3>Konservasi Alam</h3>
+                            <p>Melindungi ekosistem dan satwa liar dari kerusakan lingkungan. Lindungi alam kita</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 4 -->
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e">
+                        <div class="content">
+                            <div class="meta">
+                                <span>Jepang</span>
+                                <span>16 Feb, 2023</span>
+                            </div>
+                            <h3>Gerakan Tanam Pohon</h3>
+                            <p>Penanaman pohon untuk mengurangi dampak pemanasan global. </p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 5 -->
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+                        <div class="content">
+                            <div class="meta">
+                                <span>Bali</span>
+                                <span>18 Feb, 2023</span>
+                            </div>
+                            <h3>Bersih Pantai</h3>
+                            <p>Membersihkan pantai dari sampah plastik demi menjaga laut. Ayo bersihkan pantai</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 6 -->
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+                        <div class="content">
+                            <div class="meta">
+                                <span>Medan</span>
+                                <span>20 Feb, 2023</span>
+                            </div>
+                            <h3>Daur Ulang Sampah</h3>
+                            <p>Mengolah limbah menjadi barang yang lebih bermanfaat. Ayo daur ulang sampah.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <section class="blog-section">
+        <!-- ✅ PERBAIKAN: Ganti class="container" jadi class="blog-container" -->
+        <div class="blog-container">
+            <!-- ✅ PERBAIKAN: Ganti class="subtitle" jadi class="subtitle-blog" -->
+            <h5 class="subtitle-blog">LATEST NEWS & BLOG</h5>
+            <h2 class="main-title">Help today because tomorrow you may be<br>the one who needs more helping!</h2>
+
+            <div class="card-wrapper">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="ASSET/Kebersihan.jpg" alt="Kebersihan">
+                        <div class="image-overlay">
+                            <span>Dec 01, 2024</span>
+                            <div class="overlay-icons">❤ 3 💬 0</div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Membuat Rencana Kebersihan</h3>
+                        <p>Buat jadwal dan pembagian tugas kebersihan agar lebih teratur dan mudah dilakukan setiap
+                            hari.</p>
+                        <a href="#" class="btn-read-blog">Read More</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="ASSET/udara.jpg" alt="Udara">
+                        <div class="image-overlay">
+                            <span>Dec 01, 2024</span>
+                            <div class="overlay-icons">❤ 3 💬 0</div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Udara Bersih untuk Masa Depan</h3>
+                        <p>Udara bersih penting bagi kesehatan, mari kurangi polusi demi masa depan yang lebih sehat.
+                        </p>
+                        <a href="#" class="btn-read-blog">Read More</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="ASSET/Hutan Kota.jpg" alt="Green Forest">
+                        <div class="image-overlay">
+                            <span>Dec 01, 2024</span>
+                            <div class="overlay-icons">❤ 3 💬 0</div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Harmoni Alam di Tengah Kota</h3>
+                        <p>Ruang hijau membantu mengurangi polusi dan menjaga keseimbangan lingkungan kota yang sehat.
+                        </p>
+                        <a href="#" class="btn-read-blog">Read More</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="ASSET/laut.jpg" alt="Pine Forest">
+                        <div class="image-overlay">
+                            <span>Dec 01, 2024</span>
+                            <div class="overlay-icons">❤ 3 💬 0</div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Lautan Biru Harapan Semua Orang</h3>
+                        <p>Jaga laut dari sampah dan polusi agar ekosistem tetap sehat dan berkelanjutan di masa depan.
+                        </p>
+                        <a href="#" class="btn-read-blog">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <section class="gallery-container">
+            <div class="gallery-header">
+                <p>OUR WORK</p>
+                <h2>We consider environment welfare</h2>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="ASSET/laut.jpg" alt="Laut">
+                    <div class="overlay-text">
+                        <h3>Beauty of Life</h3>
+                        <p>Gallery Name</p>
+                    </div>
+                    <div class="overlay">
+                        <span class="plus-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="ASSET/satwa.jpg" alt="Hewan">
+                    <div class="overlay-text">
+                        <h3>Beauty of Life</h3>
+                        <p>Gallery Name</p>
+                    </div>
+                    <div class="overlay">
+                        <span class="plus-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="ASSET/Bantuan Sosial.jpg" alt="Bantuan Sosial">
+                    <div class="overlay-text">
+                        <h3>Beauty of Life</h3>
+                        <p>Gallery Name</p>
+                    </div>
+                    <div class="overlay">
+                        <span class="plus-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="ASSET/anak anak.jpg" alt="Anak-anak Bahagia">
+                    <div class="overlay-text">
+                        <h3>Beauty of Life</h3>
+                        <p>Gallery Name</p>
+                    </div>
+                    <div class="overlay">
+                        <span class="plus-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="ASSET/Hutan Kota.jpg" alt="Pemandangan Alam">
+                    <div class="overlay-text">
+                        <h3>Beauty of Life</h3>
+                        <p>Gallery Name</p>
+                    </div>
+                    <div class="overlay">
+                        <span class="plus-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="ASSET/wisata.jpg" alt="petani">
+                    <div class="overlay-text">
+                        <h3>Beauty of Life</h3>
+                        <p>Gallery Name</p>
+                    </div>
+                    <div class="overlay">
+                        <span class="plus-icon">+</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <section id="team">
+        <section class="volunteer-section">
+            <div class="volunteer-container">
+                <div class="volunteer-photo-grid">
+                    <div class="mini-gallery-item">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80"
+                            alt="Relawan 1">
+                        <div class="mini-overlay">
+                            <div class="mini-text">
+                                <h3>Michelle Brown</h3>
+                                <p>Communicator</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mini-gallery-item">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80"
+                            alt="Relawan 2">
+                        <div class="mini-overlay">
+                            <div class="mini-text">
+                                <h3>Sarah Jen</h3>
+                                <p>Volunteer</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mini-gallery-item">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80"
+                            alt="Relawan 3">
+                        <div class="mini-overlay">
+                            <div class="mini-text">
+                                <h3>John Doe</h3>
+                                <p>Manager</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mini-gallery-item">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=600&q=80"
+                            alt="Relawan 4">
+                        <div class="mini-overlay">
+                            <div class="mini-text">
+                                <h3>Isabella Rossi</h3>
+                                <p>Influencer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="volunteer-content">
+                    <span class="tagline">BECOME A VOLUNTEER?</span>
+                    <h2>Kami Peduli terhadap Kesejahteraan Lingkungan</h2>
+                    <p>Bergabunglah bersama kami untuk menciptakan perubahan positif bagi bumi kita tercinta.</p>
+
+                    <ul class="benefit-list">
+                        <li>Kami bersahabat satu sama lain.</li>
+                        <li>Pelatihan gratis untuk anggota baru.</li>
+                        <li>Kesempatan emas membantu lingkungan.</li>
+                    </ul>
+
+                    <button class="btn-join">Join With Us</button>
+                </div>
+            </div>
+        </section>
+    </section>
+    <footer class="footer" id="kontak">
+        <div class="footer-container">
+            <!-- AREA UTAMA: 4 KOLOM -->
+            <div class="footer-grid">
+
+                <!-- Kolom 1: Newsletter -->
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p class="newsletter-text">Subscribe to our newsletter for latest updates, news, and exclusive
+                        offers delivered to your inbox.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit">Sign Up</button>
+                    </form>
+                </div>
+
+                <!-- Kolom 2: Our Services -->
+                <div class="footer-col">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Save Turtle</a></li>
+                        <li><a href="#">White Tiger</a></li>
+                        <li><a href="#">Social Strategy</a></li>
+                        <li><a href="#">Livelihoods</a></li>
+                        <li><a href="#">Beauty of Life</a></li>
+                        <li><a href="#">Product for Use</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Volunteer -->
+                <div class="footer-col">
+                    <h3>Volunteer</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Karen Dawson</a></li>
+                        <li><a href="#">Jack Simmons</a></li>
+                        <li><a href="#">Michael James</a></li>
+                        <li><a href="#">Steve Owen</a></li>
+                        <li><a href="#">Natalie Chapman</a></li>
+                        <li><a href="#">Carolyn Stanley</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 4: Our Gallery -->
+                <div class="footer-col">
+                    <h3>Our Gallery</h3>
+                    <div class="gallery-grid">
+                        <div class="gallery-item"><img
+                                src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=200&h=200&fit=crop"
+                                alt="Gallery 1"></div>
+                        <div class="gallery-item"><img
+                                src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=200&h=200&fit=crop"
+                                alt="Gallery 2"></div>
+                        <div class="gallery-item"><img
+                                src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=500&q=80"
+                                alt="Gallery 3"></div>
+                        <div class="gallery-item"><img
+                                src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=200&h=200&fit=crop"
+                                alt="Gallery 4"></div>
+                        <div class="gallery-item"><img
+                                src="https://images.unsplash.com/photo-1578357078586-491adf1aa5ba?w=200&h=200&fit=crop"
+                                alt="Gallery 5"></div>
+                        <div class="gallery-item"><img
+                                src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=200&h=200&fit=crop"
+                                alt="Gallery 6"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2024 <a href="#">Enviro</a>. All rights reserved.
+                </div>
+
+                <div class="social-icons">
+                    <i class="fab fa-facebook-f"></i></a>
+                    <i class="fab fa-twitter"></i></a>
+                    <i class="fab fa-instagram"></i></a>
+                    <i class="fab fa-youtube"></i></a>
+                    <i class="fab fa-linkedin-in"></i></a>
+                </div>
+
+                <div class="footer-utils">
+                    <a href="#" title="Back to Top"><i class="fas fa-arrow-up"></i></a>
+                    <a href="#" title="Language"><i class="fas fa-globe"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // COUNTER ANIMATION
+        const counters = document.querySelectorAll('.counter');
+
+        counters.forEach(counter => {
+            const updateCount = () => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+
+                const increment = target / 100;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(updateCount, 20);
+                } else {
+                    counter.innerText = target + "+";
+                }
+            };
+
+            updateCount();
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        window.onscroll = function () {
+            var header = document.getElementById("mainHeader");
+            if (window.pageYOffset > 80) {
+                header.classList.add("scrolled");
+            } else {
+                header.classList.remove("scrolled");
+            }
+        };
+    </script>
+    <script>
+        let index = 0;
+        const track = document.getElementById("track");
+        const totalCards = document.querySelectorAll(".card").length;
+
+        // jumlah card yang terlihat (3)
+        const visibleCards = 3;
+
+        function slide() {
+            index++;
+
+            // reset ke awal kalau sudah habis
+            if (index > totalCards - visibleCards) {
+                index = 0;
+            }
+
+            track.style.transform = `translateX(-${index * 100 / visibleCards}%)`;
+        }
+
+        // jalan terus tiap 3 detik
+        setInterval(slide, 3000);
+
+        // tombol manual
+        function nextSlide() {
+            slide();
+        }
+
+        function prevSlide() {
+            index--;
+            if (index < 0) {
+                index = totalCards - visibleCards;
+            }
+            track.style.transform = `translateX(-${index * 100 / visibleCards}%)`;
+        }
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const counters = document.querySelectorAll('.counter');
+
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                let current = 0;
+
+                const updateCounter = () => {
+                    const increment = target / 100;
+
+                    if (current < target) {
+                        current += increment;
+                        counter.innerText = Math.ceil(current);
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.innerText = target + '+';
+                    }
+                };
+
+                updateCounter();
+            });
+
+        });
+    </script>
+</body>
+
+</html>

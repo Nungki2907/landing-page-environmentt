@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <!-- TOPBAR -->
+ <!-- Topbar -->
+ <header id="mainHeader">
+  <div class="topbar d-flex justify-content-between align-items-center">
+  <div class="container-fluid d-flex justify-content-between align-items-center">
+        <div>
+            <i class="bi bi-envelope"></i> example@gmail.com 
+            <i class="bi bi-telephone ms-3"></i> +0123456789
+        </div>
+
+        <div>
+            <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-pinterest"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+        </div>
+    </div>
+  </div>
+
+
+ <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+    <div class="container">
+     <a class="navbar-brand fw-bold fs-3 text-success" href="#">Environs</a>
+     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+     </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+    <ul class="navbar-nav ms-auto">
+    <li class="nav-item">
+    <a class="nav-link" href="index.html">Home</a>
+    </li>
+    <li class="nav-item">
+    <a class="nav-link" href="about.html">About</a>
+    </li>
+    <li class="nav-item">
+    <a class="nav-link" href="service.html">Services</a>
+    </li>
+    <li class="nav-item">
+    <a class="nav-link" href="causes.html">Causes</a>
+    </li>
+    <li class="nav-item">
+    <a class="nav-link" href="events.html">Events</a>
+    </li>
+
+    <!-- DROPDOWN -->
+    <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+    Pages
+    </a>
+
+    <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#gallery">Gallery</a></li>
+    <li><a class="dropdown-item" href="#team">Team</a></li>
+    </ul>
+    </li>
+    <li class="nav-item">
+    <a class="nav-link" href="#kontak">Contact</a>
+    </li>
+    </ul>
+    <!-- BUTTON -->
+    <a href="#donate" class="btn btn-success px-4 donate-btn">Donate Now</a>
+    </div>
+    </div>
+    </nav>
+  </header>
+  
+  <!-- HERO CAROUSEL -->
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="5000">
+            <div class="hero-slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=2000');">
+                <div class="container h-100 d-flex align-items-center justify-content-center">
+                    <div class="text-center text-white hero-content-offset">
+                        <h5 class="subtitle">WARISAN MASA DEPAN</h5>
+                        <h1 class="display-3 fw-bold mb-3">Edukasi Untuk <br> Perubahan</h1>
+                        <p class="lead mx-auto mb-4" style="max-width: 750px;">Membangun kesadaran lingkungan sejak dini melalui workshop dan kelas alam. Jadilah mentor bagi para calon penjaga bumi.</p>
+                        <a href="#" class="btn btn-hero">Daftar Relawan Pengajar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-item" data-bs-interval="5000">
+            <div class="hero-slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=2000');">
+                <div class="container h-100 d-flex align-items-center justify-content-center">
+                    <div class="text-center text-white hero-content-offset">
+                        <h5 class="subtitle">AKSI NYATA</h5>
+                        <h1 class="display-3 fw-bold mb-3">Pulihkan Hijau <br> Bumi Kita</h1>
+                        <p class="lead mx-auto mb-4" style="max-width: 750px;">Satu pohon yang Anda tanam hari ini adalah nafas bagi generasi mendatang. Mari bergabung dalam gerakan reboisasi nasional.</p>
+                        <a href="#" class="btn btn-hero">Mulai Menanam</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-item" data-bs-interval="5000">
+            <div class="hero-slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=2000');">
+                <div class="container h-100 d-flex align-items-center justify-content-center">
+                    <div class="text-center text-white hero-content-offset">
+                        <h5 class="subtitle">KONSERVASI ALAM</h5>
+                        <h1 class="display-3 fw-bold mb-3">Lindungi Sumber <br> Kehidupan</h1>
+                        <p class="lead mx-auto mb-4" style="max-width: 750px;">Bersama menjaga ekosistem hutan dan air untuk masa depan yang lebih berkelanjutan. Setiap tetes sangat berarti.</p>
+                        <a href="#" class="btn btn-hero">Pelajari Program</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+   <section class="events">
+
+    <p class="subtitle">UPCOMING EVENTS</p>
+
+    <h2 class="title">
+        Bantulah Kami Hari Ini, Karena Besok Mungkin Anda yang Membutuhkan Lebih Banyak Bantuan!
+    </h2>
+
+    <!-- PANAH -->
+    <div class="top-controls">
+        <button onclick="prevSlide()"><i class="fa fa-arrow-left"></i></button>
+        <button onclick="nextSlide()"><i class="fa fa-arrow-right"></i></button>
+    </div>
+
+    <div class="wrapper">
+        <div class="viewport">
+            <div class="track" id="track">
+
+                <!-- CARD 1 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&auto=format&fit=crop">
+                    <div class="content">
+                        <div class="meta">
+                            <span>Indonesia</span>
+                            <span>10 Feb, 2023</span>
+                        </div>
+                        <h3>Aksi Bersih Kota</h3>
+                        <p>Kegiatan gotong royong membersihkan lingkungan perkotaan dari sampah.</p>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&auto=format&fit=crop">
+                    <div class="content">
+                        <div class="meta">
+                            <span>China</span>
+                            <span>12 Feb, 2023</span>
+                        </div>
+                        <h3>Pelestarian Hutan</h3>
+                        <p>Program menjaga kelestarian hutan dan mencegah penebangan liar. Mari lestarikan hutan kita bersama.</p>
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff">
+                    <div class="content">
+                        <div class="meta">
+                            <span>Rusia</span>
+                            <span>14 Feb, 2023</span>
+                        </div>
+                        <h3>Konservasi Alam</h3>
+                        <p>Melindungi ekosistem dan satwa liar dari kerusakan lingkungan. Lindungi alam kita</p>
+                    </div>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e">
+                    <div class="content">
+                        <div class="meta">
+                            <span>Jepang</span>
+                            <span>16 Feb, 2023</span>
+                        </div>
+                        <h3>Gerakan Tanam Pohon</h3>
+                        <p>Penanaman pohon untuk mengurangi dampak pemanasan global. </p>
+                    </div>
+                </div>
+
+                <!-- CARD 5 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+                    <div class="content">
+                        <div class="meta">
+                            <span>Bali</span>
+                            <span>18 Feb, 2023</span>
+                        </div>
+                        <h3>Bersih Pantai</h3>
+                        <p>Membersihkan pantai dari sampah plastik demi menjaga laut. Ayo bersihkan pantai</p>
+                    </div>
+                </div>
+
+                <!-- CARD 6 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+                    <div class="content">
+                        <div class="meta">
+                            <span>Medan</span>
+                            <span>20 Feb, 2023</span>
+                        </div>
+                        <h3>Daur Ulang Sampah</h3>
+                        <p>Mengolah limbah menjadi barang yang lebih bermanfaat. Ayo daur ulang sampah.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<div style="text-align:right; padding:20px;">
+    <a href="index.html" style="background:green;color:white;padding:8px 14px;text-decoration:none;border-radius:4px;">
+        Back to Home
+    </a>
+</div>
+
+ <footer class="footer" id="kontak">
+    <div class="footer-container">
+        <!-- AREA UTAMA: 4 KOLOM -->
+        <div class="footer-grid">
+            
+            <!-- Kolom 1: Newsletter -->
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p class="newsletter-text">Subscribe to our newsletter for latest updates, news, and exclusive offers delivered to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Sign Up</button>
+                </form>
+            </div>
+
+            <!-- Kolom 2: Our Services -->
+            <div class="footer-col">
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Save Turtle</a></li>
+                    <li><a href="#">White Tiger</a></li>
+                    <li><a href="#">Social Strategy</a></li>
+                    <li><a href="#">Livelihoods</a></li>
+                    <li><a href="#">Beauty of Life</a></li>
+                    <li><a href="#">Product for Use</a></li>
+                </ul>
+            </div>
+
+            <!-- Kolom 3: Volunteer -->
+            <div class="footer-col">
+                <h3>Volunteer</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Karen Dawson</a></li>
+                    <li><a href="#">Jack Simmons</a></li>
+                    <li><a href="#">Michael James</a></li>
+                    <li><a href="#">Steve Owen</a></li>
+                    <li><a href="#">Natalie Chapman</a></li>
+                    <li><a href="#">Carolyn Stanley</a></li>
+                </ul>
+            </div>
+
+            <!-- Kolom 4: Our Gallery -->
+            <div class="footer-col">
+                <h3>Our Gallery</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=200&h=200&fit=crop" alt="Gallery 1"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=200&h=200&fit=crop" alt="Gallery 2"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=500&q=80" alt="Gallery 3"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=200&h=200&fit=crop" alt="Gallery 4"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1578357078586-491adf1aa5ba?w=200&h=200&fit=crop" alt="Gallery 5"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=200&h=200&fit=crop" alt="Gallery 6"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- COPYRIGHT BARIS PALING BAWAH -->
+        <div class="footer-bottom">
+            <div class="copyright">
+                &copy; 2024 <a href="#">Enviro</a>. All rights reserved.
+            </div>
+            
+            <div class="social-icons">
+                <i class="fab fa-facebook-f"></i></a>
+                <i class="fab fa-twitter"></i></a>
+                <i class="fab fa-instagram"></i></a>
+                <i class="fab fa-youtube"></i></a>
+                <i class="fab fa-linkedin-in"></i></a>
+            </div>
+
+            <div class="footer-utils">
+                <a href="#" title="Back to Top"><i class="fas fa-arrow-up"></i></a>
+                <a href="#" title="Language"><i class="fas fa-globe"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
